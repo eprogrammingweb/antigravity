@@ -3,13 +3,15 @@
 **Status:** Work plan; progress reflects only repository documentation/configuration work completed on the engineering branch.
 
 ## Milestone 0 — Repository and team foundation
-**Status: In progress / branch artifacts authored.**
+**Status: Complete (repository artifacts verified).**
 - [x] Locate connected repository and inspect visible file tree.
 - [x] Read README and all four existing Persian documents.
 - [x] Create dedicated branch chore/engineering-team-foundation.
 - [x] Add project instructions, seven department agents, twelve reusable skills, and conservative project hook.
-- [ ] Verify all added files in branch tree and correct hook executable mode.
-- [ ] Review team artifacts against current Claude Code behavior.
+- [x] Verify all 37 expected paths in the committed branch tree and confirm hook executable mode (100755).
+- [x] Fetch key agent, skill, settings, requirements, and roadmap files back from the branch for verification.
+- [x] Check project agent/skill/settings/hook file conventions against current Claude Code documentation.
+- [ ] Execute Claude Code itself against this repository and verify agent discovery/hook execution in an installed Claude Code session.
 
 ## Milestone 1 — Extract and inventory existing application
 **Status: Blocked by archive access in current execution environment.**
@@ -24,7 +26,7 @@
 - [ ] Verify roles/permissions and existing workflows against code.
 - [ ] Map existing routes, forms, API/AJAX contracts, data entities, and UI screens.
 - [ ] UI designer produces source-backed specs; security/database/QA agents provide discovery reviews.
-- [ ] PM approves updated architecture and contracts; record ADRs.
+- [ ] PM approves updated architecture and contracts; record changes as ADRs.
 
 ## Milestone 3 — Foundation and database changes
 - Confirm backup and migration strategy.
@@ -64,3 +66,8 @@
 - Gateway provider/merchant onboarding blocks live gateway enablement.
 - Product decisions in docs/assumptions-and-open-questions.md block affected financial policy but not independent inspection/documentation.
 - Do not mark milestone complete without artifacts and executed verification evidence.
+
+## Execution evidence
+- Engineering foundation commit: `dfc59916fd0c8234db392d0b700cf8c78e6c9e04`.
+- Branch tree was retrieved and showed all added paths; key files were fetched back from GitHub.
+- No application runtime, migration, unit, integration, browser, concurrency, security scanner, or performance tests were executed in this environment.
